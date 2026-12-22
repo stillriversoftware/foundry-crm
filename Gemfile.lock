@@ -229,7 +229,7 @@ GEM
       racc (~> 1.4)
     openssl (4.1.0)
     ostruct (0.6.3)
-    pagy (43.8.9)
+    pagy (43.8.10)
       json
       uri
       yaml
